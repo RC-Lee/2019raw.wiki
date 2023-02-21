@@ -1239,27 +1239,35 @@ When you have completed all the requirements above, please add a section below f
 ! Pull Requests
 ! Blog Posts
 |-
+
 |[https://github.com/jerryshueh @jerryshueh] - Cheng-Tuo Shueh
+
 |#1 https://github.com/HackeSta/atom-icons/issues/12 <br> #2 https://github.com/ZoranPandovski/design-patterns/issues/261 <br> #3 https://github.com/vichitr/HacktoberfestForBeginners/issues/6 <br> #4 https://github.com/vichitr/HacktoberfestForBeginners/issues/3
 |#1 https://github.com/HackeSta/atom-icons/pull/38 <br> #2 https://github.com/ZoranPandovski/design-patterns/pull/273 <br> #3 https://github.com/vichitr/HacktoberfestForBeginners/pull/171 <br> #4 https://github.com/vichitr/HacktoberfestForBeginners/pull/266
 |#1 https://osstudent.blogspot.com/2019/10/as-mentioned-in-my-last-blog-post-i-am.html <br> #2 https://osstudent.blogspot.com/2019/10/dps-909-release-02-hacktoberfest-week-2.html <br> #3 https://osstudent.blogspot.com/2019/10/dps-909-release-02-hacktoberfest-week-3.html <br> #4 https://osstudent.blogspot.com/2019/10/dps-909-release-02-hacktoberfest-week-3_26.html
 |-
+
 |https://github.com/brucremo @brucremo] - Bruno Alexander Cremonese de Morais
+
 |https://github.com/MasterKN48/MERN-Stack-Login-Methods/issues/4
 |https://github.com/MasterKN48/MERN-Stack-Login-Methods/pull/6
 |https://bacmme.blogspot.com/2019/10/my-first-pull-request-hacktoberfest.html
 |-
+
 |https://github.com/jordanhui19 @jordanhui19] - Jordan Hui
+
 |#1: https://github.com/Half-Shot/matrix-appservice-discord/issues/558 <br> #2: https://github.com/hamzaolak/fast-read/issues/16 <br> #3: https://github.com/Zarel/Pokemon-Showdown-Client/issues/1384 <br> #4: https://github.com/beumerr/quaco/issues/4 / https://github.com/Zarel/Pokemon-Showdown-Client/issues/1384<br> 
 |#1: https://github.com/Half-Shot/matrix-appservice-discord/pull/560 <br> #2: https://github.com/hamzaolak/fast-read/pull/18 <br> #3: https://github.com/Zarel/Pokemon-Showdown-Client/pull/1385 <br> #4: https://github.com/beumerr/quaco/pull/18 / https://github.com/Zarel/Pokemon-Showdown-Client/pull/1385<br>
 |#1: https://jhuiosd600.blogspot.com/2019/10/first-contribution-of-hacktoberfest.html <br> #2: https://jhuiosd600.blogspot.com/2019/10/second-contribution-of-hacktoberfest.html <br> #3: https://jhuiosd600.blogspot.com/2019/10/week-3-of-hacktoberfest.html <br> #4: https://jhuiosd600.blogspot.com/2019/11/final-week-of-hacktoberfest.html <br>
 |-
 |https://github.com/nazneennahar @nazneennahar] - Nazneen Nahar
+
 |https://github.com/vinitshahdeo/Email-Signature-Template/issues/1#   <br> #2:https://github.com/sabamosleh/DataStructureExamples/issues/4 <br>#3https://github.com/ShivangiSingh17/Java-Jet/pull/168  <br> #4: https://github.com/vinitshahdeo/inspirational-quotes/issues/4
 |https://github.com/vinitshahdeo/Email-Signature-Template/pull/16     <br> #2:https://github.com/sabamosleh/DataStructureExamples/pull/15  <br> #3 https://github.com/ShivangiSingh17/Java-Jet/pull/179 <br> #4: https://github.com/vinitshahdeo/inspirational-quotes/pull/536
 |https://inspirationalnation.wordpress.com/2019/10/06/hacktoberfest-part1/  <br> #2:https://inspirationalnation.wordpress.com/2019/10/14/hacktoberfest-part2/ <br> #3 https://inspirationalnation.wordpress.com/2019/10/21/hacktober-part-3/ <br> #4: https://inspirationalnation.wordpress.com/2019/10/21/hacktoberfest-part-4/
 |-
 |[https://github.com/jatinAroraGit @JatinAroraGit] - Jatin Arora
+
 |1: https://github.com/edgi-govdata-archiving/web-monitoring-ui/issues/407 <br>
 2: https://github.com/edgi-govdata-archiving/web-monitoring-ui/issues/411  <br>
 3: https://github.com/codelab-fun/codelab/issues/1033 <br>
@@ -1276,6 +1284,7 @@ When you have completed all the requirements above, please add a section below f
 |-
 |-
 |[https://github.com/kartik-budhiraja @kartik-budhiraja] - Kartik Budhiraja
+
 |#1: https://github.com/facebook/create-react-app/issues/7519 <br> #2: https://github.com/amaurymartiny/shoot-i-smoke/issues/280 <br> #3: https://github.com/amaurymartiny/shoot-i-smoke/issues/23 <br> #4: https://github.com/xlayers/xlayers/issues/327
 |
 * #1: https://github.com/facebook/create-react-app/pull/7816 <br>
@@ -1290,6 +1299,7 @@ When you have completed all the requirements above, please add a section below f
 
 
 |https://github.com/jacob-shuman @jacob-shuman] - Jacob Shuman
+
 |#1 https://github.com/mearns/props-model/issues/1 <br> #2 https://github.com/sibnerian/electron-promise-ipc/issues/15
 |#1 https://github.com/mearns/props-model/pull/2 <br> #2 https://github.com/sibnerian/electron-promise-ipc/pull/16
 |#1 https://medium.com/@jacobshuman7/first-hacktoberfest-issue-8d79b4f1fa1b?sk=90914c5a5b78bc21cff8ec2334fb3e8e <br> #2 https://medium.com/@jacobshuman7/hacktoberfest-issue-2-8f5e4011bc95?sk=8ebef2f9ff2898284e5bcbf781b2119b
@@ -1297,6 +1307,7 @@ When you have completed all the requirements above, please add a section below f
 
 
 |[https://github.com/MusaBajwa @MusaBajwa] - Musawar Bajwa
+
 |#1 https://github.com/Math-Computing-Society-MCS/Algorithms/issues/12 <br> #2 https://github.com/Swap76/Learn-JavaScript/issues/58 <br> #3 https://github.com/MadhavJivrajani/proJect-HaasiL/issues/2 <br> #4 https://github.com/Swap76/Learn-JavaScript/issues/270
 |#1 https://github.com/Math-Computing-Society-MCS/Algorithms/pull/17 <br> #2 https://github.com/Swap76/Learn-JavaScript/pull/63 <br> #3  https://github.com/MadhavJivrajani/proJect-HaasiL/pull/4 <br> #4 https://github.com/Swap76/Learn-JavaScript/pull/274
 |#1 https://musawarbajwa.wordpress.com/2019/10/07/lab-4/ <br> #2 https://musawarbajwa.wordpress.com/2019/10/15/0-2-release/ <br> #3 https://musawarbajwa.wordpress.com/2019/10/28/my-third-pr/ <br> #4 https://wordpress.com/block-editor/post/musawarbajwa.wordpress.com/72
@@ -1304,6 +1315,7 @@ When you have completed all the requirements above, please add a section below f
 
 
 |[https://github.com/cyh0968 @cyh0968] - Yohan Choi
+
 |#1 https://github.com/nchand/BarCodeGenerator/issues/1 <br>#2 https://github.com/Swap76/Learn-JavaScript/issues/23 <br>#3 https://github.com/Swap76/Learn-JavaScript/issues/241 <br>#4 https://github.com/Swap76/Learn-JavaScript/issues/328
 |#1 https://github.com/nchand/BarCodeGenerator/pull/2 <br>#2 https://github.com/Swap76/Learn-JavaScript/pull/322<br>#3 https://github.com/Swap76/Learn-JavaScript/pull/324 <br>#4 https://github.com/Swap76/Learn-JavaScript/pull/329
 |#1 https://ychoi63.blogspot.com/2019/10/osd600-lab04-first-pull-request.html <br>#2 https://ychoi63.blogspot.com/2019/10/the-second-pull-request.html<br>#3 https://ychoi63.blogspot.com/2019/10/the-third-pull-request.html<br>#4 https://ychoi63.blogspot.com/2019/10/the-fourth-pull-request.html
@@ -1311,7 +1323,7 @@ When you have completed all the requirements above, please add a section below f
 
 
 |[https://github.com/Manan311 @Manan311] - Manan Patel
-|
+
 1: https://github.com/EduardoNunes5/TicTacToe/issues/3<br>
 2: https://github.com/cherryWood55/Quiz-Game/issues/31<br>
 3: https://github.com/Math-Computing-Society-MCS/Algorithms/issues/12<br>
