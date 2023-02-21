@@ -1287,21 +1287,29 @@ When you have completed all the requirements above, please add a section below f
 * #3: https://kartikopensource.wordpress.com/2019/10/21/hacktoberfest-pr3/ <br>
 * #4: https://kartikopensource.wordpress.com/2019/10/21/hacktoberfest-pr4/ <br>
 |-
+
+
 |https://github.com/jacob-shuman @jacob-shuman] - Jacob Shuman
 |#1 https://github.com/mearns/props-model/issues/1 <br> #2 https://github.com/sibnerian/electron-promise-ipc/issues/15
 |#1 https://github.com/mearns/props-model/pull/2 <br> #2 https://github.com/sibnerian/electron-promise-ipc/pull/16
 |#1 https://medium.com/@jacobshuman7/first-hacktoberfest-issue-8d79b4f1fa1b?sk=90914c5a5b78bc21cff8ec2334fb3e8e <br> #2 https://medium.com/@jacobshuman7/hacktoberfest-issue-2-8f5e4011bc95?sk=8ebef2f9ff2898284e5bcbf781b2119b
 |-
+
+
 |[https://github.com/MusaBajwa @MusaBajwa] - Musawar Bajwa
 |#1 https://github.com/Math-Computing-Society-MCS/Algorithms/issues/12 <br> #2 https://github.com/Swap76/Learn-JavaScript/issues/58 <br> #3 https://github.com/MadhavJivrajani/proJect-HaasiL/issues/2 <br> #4 https://github.com/Swap76/Learn-JavaScript/issues/270
 |#1 https://github.com/Math-Computing-Society-MCS/Algorithms/pull/17 <br> #2 https://github.com/Swap76/Learn-JavaScript/pull/63 <br> #3  https://github.com/MadhavJivrajani/proJect-HaasiL/pull/4 <br> #4 https://github.com/Swap76/Learn-JavaScript/pull/274
 |#1 https://musawarbajwa.wordpress.com/2019/10/07/lab-4/ <br> #2 https://musawarbajwa.wordpress.com/2019/10/15/0-2-release/ <br> #3 https://musawarbajwa.wordpress.com/2019/10/28/my-third-pr/ <br> #4 https://wordpress.com/block-editor/post/musawarbajwa.wordpress.com/72
 |-
+
+
 |[https://github.com/cyh0968 @cyh0968] - Yohan Choi
 |#1 https://github.com/nchand/BarCodeGenerator/issues/1 <br>#2 https://github.com/Swap76/Learn-JavaScript/issues/23 <br>#3 https://github.com/Swap76/Learn-JavaScript/issues/241 <br>#4 https://github.com/Swap76/Learn-JavaScript/issues/328
 |#1 https://github.com/nchand/BarCodeGenerator/pull/2 <br>#2 https://github.com/Swap76/Learn-JavaScript/pull/322<br>#3 https://github.com/Swap76/Learn-JavaScript/pull/324 <br>#4 https://github.com/Swap76/Learn-JavaScript/pull/329
 |#1 https://ychoi63.blogspot.com/2019/10/osd600-lab04-first-pull-request.html <br>#2 https://ychoi63.blogspot.com/2019/10/the-second-pull-request.html<br>#3 https://ychoi63.blogspot.com/2019/10/the-third-pull-request.html<br>#4 https://ychoi63.blogspot.com/2019/10/the-fourth-pull-request.html
 |-
+
+
 |[https://github.com/Manan311 @Manan311] - Manan Patel
 |
 1: https://github.com/EduardoNunes5/TicTacToe/issues/3<br>
